@@ -79,7 +79,7 @@ function meetingsL(){
     var d=new Date(m.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",year:"numeric"});
     return'<div class="card" style="margin-bottom:10px"><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><strong>'+esc(d)+"</strong><span>"+esc(m.name)+"</span>"+pill(m.minutesStatus==="Upcoming"?"Upcoming":"Minutes: "+m.minutesStatus)+"</div>"+
       (function(){
-        if(m.upcoming)return"";
+        if(m.upcoming){return m.summary.length?"<p class=\"cap\" style=\"margin:6px 0 0\">Planned agenda (outcomes not yet known):</p><ul>"+m.summary.map(function(b){return"<li>"+esc(b)+"</li>";}).join("")+'</ul><p class="cap">From the '+esc(m.textSource||"documents")+".</p>":"";}
         var recent=m.date>="2026-07-31";
         var sum=m.summary.length?"<ul>"+m.summary.map(function(b){return"<li>"+esc(b)+"</li>";}).join("")+"</ul>":"";
         var src='<p class="cap">From the '+esc(m.textSource||"documents")+'.</p>';
@@ -100,7 +100,7 @@ function promisesV(){
     return'<div class="card"><h3 style="margin:0">'+esc(o.name)+'</h3><p class="cap" style="margin:2px 0">'+esc(o.role)+" · "+esc(o.term)+'</p><p class="cap" style="margin:2px 0"><a href="'+esc(o.runSrc)+'" target="_blank" rel="noopener">'+esc(o.run)+'</a></p>'+
     (a!==null?'<p style="margin:8px 0 2px"><strong>Overall: '+a+'%</strong></p>'+bar(a):'<p><strong>Not scored</strong></p>')+(o.note?'<p class="cap">'+esc(o.note)+'</p>':'')+
     o.promises.map(function(p){return'<div class="prom"><div><a href="'+esc(p.src)+'" target="_blank" rel="noopener">'+esc(p.p)+'</a>'+(p.vague?' <span class="cap">(vague)</span>':'')+'</div><div style="display:flex;gap:8px;align-items:center"><span class="pill" style="background:'+SC[p.status]+';color:#fff">'+esc(p.status)+'</span>'+(p.pct!==null?'<span class="cap">'+p.pct+'%</span>':'')+'</div>'+(p.pct!==null?bar(p.pct):'')+'<details><summary>Why</summary><p style="font-size:14px;margin:4px 0">'+esc(p.why)+'</p>'+(p.ev.length?'<p class="cap">Evidence: '+p.ev.map(function(e){return'<a href="'+esc(e[1])+'" target="_blank" rel="noopener">'+esc(e[0])+'</a>';}).join(" · ")+'</p>':'')+'</details></div>';}).join("")+'</div>';}).join("");
-  $("cands").innerHTML=candidates2027.length?candidates2027.map(function(c){return"<p>"+esc(c.name)+"</p>";}).join(""):'<p><strong>None declared yet.</strong> No public 2027 candidacies for Eagle Mountain mayor or council were found as of Oct 29, 2026. Formal filing is expected in early June 2027. This section will list candidates and their own stated messaging once they declare.</p>';
+  $("cands").innerHTML=candidates2027.length?candidates2027.map(function(c){return"<p>"+esc(c.name)+"</p>";}).join(""):'<p><strong>None declared yet.</strong> No public 2027 candidacies for Eagle Mountain mayor or council were found as of Nov 4, 2026. Formal filing is expected in early June 2027. This section will list candidates and their own stated messaging once they declare.</p>';
 }
 function opinionV(){
   var C={"Positive":"#15803d","Mixed":"#b45309","Negative":"#b91c1c","Too little data":"#6b7280"};

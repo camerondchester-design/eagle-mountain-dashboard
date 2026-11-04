@@ -1,5 +1,5 @@
 // All items sourced; see src links. Compiled Oct 29, 2026.
-const TODAY = "2026-10-29";
+const TODAY = "2026-11-04";
 const projects = [
  {id:"meta",name:"Meta data center campus",topic:"Data centers",status:"Complete",progress:"Operating since Jul 2021; expansion announced, progress unknown",ms:[{date:"2018-05",stage:"Proposed",label:"Announced as Facebook"},{date:"2021-07",stage:"Complete",label:"First building online"},{date:"2025-11",stage:"Approved",label:"Sweetwater #4 (~567 acres) approved"},{date:"2026-09-14",stage:"Proposed",label:"Three more buildings announced"}],note:"Signs as Stadion, LLC. Total Utah investment over $3B per Meta.",src:["https://civicrollcall.com/data-centers.html","https://www.utahbusiness.com/industry/2026/09/14/meta-boosts-eagle-mountain-investment-3-billion-utah-data-center/"]},
  {id:"qts1",name:"QTS SLC1 campus",topic:"Data centers",status:"Under construction",progress:"Building 1 topped out; buildings 1-3 due end of 2026 (third-party, unverified); none open as of Sep 2026",ms:[{date:"2024-01",stage:"Proposed",label:"Entry noted in Tract release"},{date:"2026-03-25",stage:"Approved",label:"Extended construction hours approved"},{date:"2026-04-17",stage:"Under construction",label:"First building topped out"},{date:"2026-12",stage:"Complete",label:"Buildings 1-3 due (not official)",expected:true}],note:"Five buildings on about 193 acres; $6B by company figure.",src:["https://eaglemountain.gov/eagle-mountain-city-celebrates-major-milestone-with-qts-topping-out-ceremony/","https://civicrollcall.com/data-centers.html"]},
@@ -36,6 +36,7 @@ const amenities = [
  {name:"Lowe's Home Improvement",cat:"Grocery & retail",status:"Approved",when:"TBD per city",where:"Eagle's Landing",src:"https://eaglemountain.gov/lowes-smiths-gain-city-council-approval/"},
  {name:"Freddy's Frozen Custard & Steakburgers",cat:"Restaurants",status:"Open",when:"Feb 18, 2026",where:"3567 E Pony Express Pkwy",src:"https://www.freddys.com/blog/freddys-opens-eagle-mountain-wednesday"},
  {name:"Panda Express",cat:"Restaurants",status:"Open",when:"Aug 7, 2026 (grand opening)",where:"4180 Pony Express Pkwy",src:"https://www.valleyjournals.com/events/346057/panda-express-grand-opening-celebration"},
+ {name:"Costa Vida",cat:"Restaurants",status:"Open",when:"Opening promotions Oct 8 to 10, 2026; grand opening ceremony Oct 10 (per a local newsletter, unofficial)",where:"4272 N 1620 E, Suite 110 (near Pony Express Pkwy)",src:"https://www.eaglemountainvalue.com/p/valueletter-2026-october-05"},
  {name:"Eagle's Landing center",cat:"Commercial centers",status:"Approved",when:"TBD",where:"North of Mid Valley Rd, east of Pony Express Pkwy (Overland MDA)",src:"https://eaglemountain.openutah.org/development/overland-master-development-agreement-eagles-landing-project"},
  {name:"Gateway Park land use plan",cat:"Commercial centers",status:"Proposed",when:"Unknown",where:"About 600 acres north of SR-73",src:"https://eaglemountain.openutah.org/meetings/2c821a48-6a43-415d-af7e-f4914baf7945"},
  {name:"Sweetwater Park, Smith Ranch Regional Park",cat:"Parks & rec",status:"Open (partly developed as of 2020 plan)",when:"Unknown",where:"Not stated in source",src:"https://eaglemountain.gov/wp-content/uploads/2026/04/mp-parks-trails-open-space-master-plan.pdf"},
@@ -55,7 +56,7 @@ const pins = [
  {name:"Meta data center campus",lat:40.2688261,lng:-112.0175808,approx:true,note:"Approximate: center of OSM industrial area tagged for Meta",src:"https://www.openstreetmap.org/way/1035123482"}
 ];
 
-// Meetings from the city's CivicClerk portal API (eaglemountainut.api.civicclerk.com), pulled Oct 29, 2026.
+// Meetings from the city's CivicClerk portal API (eaglemountainut.api.civicclerk.com), pulled Oct 29, 2026 and refreshed Nov 4, 2026.
 // minutesStatus: Approved = 'Approved Minutes' file published; Pending = none published yet.
 const meetings = [
 {
@@ -143,18 +144,35 @@ const meetings = [
 "decisions": []
 },
 {
-"id": 731,
+"id": 776,
 "date": "2026-11-17",
-"body": "City Council",
-"name": "City Council Meeting",
+"body": "Redevelopment Agency",
+"name": "Redevelopment Agency Board Meeting (8:00 PM)",
 "upcoming": true,
 "summary": [],
 "agenda": null,
 "packet": null,
 "minutes": null,
 "minutesStatus": "Upcoming",
-"portal": "https://eaglemountainut.portal.civicclerk.com/event/731/files",
+"portal": "https://eaglemountainut.portal.civicclerk.com/event/776/files",
 "decisions": []
+},
+{
+"id": 731,
+"date": "2026-11-17",
+"body": "City Council",
+"name": "City Council Meeting",
+"upcoming": true,
+"summary": [
+"The city says a formal resolution to rename the Wildlife Corridor for Todd A. Black is planned for this meeting (city agenda preview, Nov 3). No agenda posted yet."
+],
+"agenda": null,
+"packet": null,
+"minutes": null,
+"minutesStatus": "Upcoming",
+"portal": "https://eaglemountainut.portal.civicclerk.com/event/731/files",
+"decisions": [],
+"textSource": "city agenda preview"
 },
 {
 "id": 680,
@@ -162,13 +180,16 @@ const meetings = [
 "body": "Planning Commission",
 "name": "Planning Commission Meeting",
 "upcoming": true,
-"summary": [],
+"summary": [
+"The draft Water Rights Code is expected to return for action, with public hearings starting 6:30 PM (per Utah Record and Eagle Mountain Value, both unofficial). No agenda posted yet."
+],
 "agenda": null,
 "packet": null,
 "minutes": null,
 "minutesStatus": "Upcoming",
 "portal": "https://eaglemountainut.portal.civicclerk.com/event/680/files",
-"decisions": []
+"decisions": [],
+"textSource": "third-party summaries"
 },
 {
 "id": 774,
@@ -176,13 +197,16 @@ const meetings = [
 "body": "City Council",
 "name": "City Council Special Session",
 "upcoming": true,
-"summary": [],
+"summary": [
+"Special session on the city's speed study results, 5 PM at the Public Works Building (per the Eagle Mountain Value newsletter, unofficial). No agenda posted yet."
+],
 "agenda": null,
 "packet": null,
 "minutes": null,
 "minutesStatus": "Upcoming",
 "portal": "https://eaglemountainut.portal.civicclerk.com/event/774/files",
-"decisions": []
+"decisions": [],
+"textSource": "newsletter"
 },
 {
 "id": 718,
@@ -190,27 +214,36 @@ const meetings = [
 "body": "City Council",
 "name": "City Council Meeting",
 "upcoming": true,
-"summary": [],
-"agenda": null,
-"packet": null,
+"summary": [
+"Work session (discussion only, no votes): a proposed Strategic Industry Performance Incentive Program for recruiting employers, the draft Water Rights Code, the Deer Run concept plan (Ivory Homes, 93 lots on about 61 acres), a Harmony townhome design exception, and the proposed renaming of the Wildlife Corridor",
+"Public hearings: zoning cleanup for Oak Hollow (about 38 acres) and Parkway Crossroads (about 7 acres), and the city's first artificial turf standards",
+"Scheduled item: whether to start the notice and hearing process for a resident's request to buy about 0.04 acre of city land at Meadow Ranch",
+"Consent agenda: Oct 20 minutes, UCCU Express drive-up site plan, and a land agreement with the Ranches Golf Course (about 3.47 acres for a wider Ranches Parkway, about $896,000 owed to the city forgiven, estimated total value about $1.05M)"
+],
+"agenda": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3028,plainText=false)",
+"packet": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3030,plainText=false)",
 "minutes": null,
 "minutesStatus": "Upcoming",
 "portal": "https://eaglemountainut.portal.civicclerk.com/event/718/files",
-"decisions": []
+"decisions": [],
+"textSource": "amended agenda (posted Oct 30) and the city's Nov 3 agenda preview. Outcomes will be added once minutes are posted"
 },
 {
 "id": 760,
 "date": "2026-11-03",
 "body": "City Council",
 "name": "City Council Meeting- Special Meeting",
-"upcoming": true,
-"summary": [],
+"upcoming": false,
+"summary": [
+"Listed as a special meeting at 5 PM in the portal and in a local newsletter (unofficial). No agenda was posted, and the portal no longer lists it as of Nov 4. Whether it was held is unconfirmed."
+],
 "agenda": null,
 "packet": null,
 "minutes": null,
-"minutesStatus": "Upcoming",
+"minutesStatus": "None posted",
 "portal": "https://eaglemountainut.portal.civicclerk.com/event/760/files",
-"decisions": []
+"decisions": [],
+"textSource": "portal listing and Eagle Mountain Value newsletter (Nov 2)"
 },
 {
 "id": 775,
@@ -237,16 +270,29 @@ const meetings = [
 "name": "Planning Commission Meeting",
 "upcoming": false,
 "summary": [
-"Discussion of a water rights code",
-"Hearings on code changes for public/private utilities (17.20, 17.10) and greenhouse/farm products (17.65.080)"
+"Planning Commission (3 of 6 voting members present) recommended approval, 3-0, of code changes allowing public and private utilities, and power transmission lines as a permitted use, in the Agricultural Zone; the City Council decides next",
+"Recommended approval, 3-0, of standards for home businesses selling greenhouse, farm and floricultural products (17.65.080)",
+"Work session: draft Water Rights Code (Water Rights Analyst position; residential water dedicated at master plan or preliminary plat, nonresidential before the first building permit); it returns for action Nov 10",
+"Approved the Oct 13 minutes, 3-0"
 ],
 "agenda": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3012,plainText=false)",
 "packet": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3013,plainText=false)",
 "minutes": null,
 "minutesStatus": "Pending",
 "portal": "https://eaglemountainut.portal.civicclerk.com/event/692/files",
-"textSource": "agenda",
-"decisions": []
+"textSource": "agenda and Utah Record's AI-generated summary (unofficial), until official minutes are posted",
+"decisions": [
+{
+"item": "EMMC 17.20 and 17.10: utilities and power transmission lines in the Agricultural Zone",
+"outcome": "Recommended approval",
+"vote": "3-0"
+},
+{
+"item": "EMMC 17.65.080: greenhouse and farm products home business",
+"outcome": "Recommended approval",
+"vote": "3-0"
+}
+]
 },
 {
 "id": 730,
@@ -258,7 +304,8 @@ const meetings = [
 "Corrigan Farms rezone (approved 5-0) and development agreement (approved 4-1, power plant language removed)",
 "Discussion: MAP funding priorities and alternative energy overlay zone revisions",
 "Resolutions on the community chaplain program, a Pony Express Land Development encroachment license, and the Quicksilver Solar CRA interlocal agreement",
-"Landscaping/artificial turf code amendment (16.25.040, 17.10.030)"
+"Landscaping/artificial turf code amendment (16.25.040, 17.10.030)",
+"Minutes of this meeting are on the Nov 4 consent agenda for approval"
 ],
 "agenda": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3004,plainText=false)",
 "packet": "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3008,plainText=false)",
@@ -2394,18 +2441,18 @@ const CC = id => "https://eaglemountainut.api.civicclerk.com/v1/Meetings/GetMeet
 const election = {
   date:"2027-11-02", label:"Municipal general election, Tue Nov 2, 2027 (expected)",
   notes:"Eagle Mountain holds city elections in odd years. Nov 3, 2026 is a state/federal general election with no city offices on the ballot. Candidate filing for 2027 is expected in early June 2027 and a primary (if needed) in August 2027; confirm exact dates with the City Recorder.",
-  seats:["City Council seat held by Melissa Clark (term ends Dec 2027)","City Council seat held by Rich Wood (term ends Dec 2027)","City Council seat held by appointee Zachory Huish (originally Jared Gray's 2023 seat; the city's appointment notice says 'through Dec. 2028', which conflicts with the two-year remainder it also cites. Confirm with the city.)"],
+  seats:["City Council seat held by Melissa Clark (term ends Dec 2027)","City Council seat held by Rich Wood (term ends Dec 2027)","City Council seat held by appointee Zachory Huish (originally Jared Gray's 2023 seat; the city's appointment notice says 'through Dec. 2028', which conflicts with the two-year remainder it also cites. Confirm with the city. A local newsletter's roster, Eagle Mountain Value (unofficial), lists his term as 2026 to 2027, but the city has not clarified.)"],
   notUp:"Mayor Gray and Council Members Whiting and Wright serve through Dec 2029.",
-  src:["https://www.ballotready.org/people/rich-wood-cd305004-b7da-4ddc-9faf-27f2548a7629","https://eaglemountain.gov/city-council-appoints-zachory-huish-to-vacant-seat/","https://eaglemountain.gov/applications-now-open-to-fill-city-council-vacancy/","https://eaglemountain.gov/newly-elected-leaders-take-the-oath-of-office/","https://goodparty.org/elections/position/ut/eagle-mountain/city-legislature"]
+  src:["https://www.ballotready.org/people/rich-wood-cd305004-b7da-4ddc-9faf-27f2548a7629","https://eaglemountain.gov/city-council-appoints-zachory-huish-to-vacant-seat/","https://eaglemountain.gov/applications-now-open-to-fill-city-council-vacancy/","https://eaglemountain.gov/newly-elected-leaders-take-the-oath-of-office/","https://goodparty.org/elections/position/ut/eagle-mountain/city-legislature","https://emv.soudub.com/civic/"]
 };
-const candidates2027 = []; // none publicly declared as of Oct 29, 2026
+const candidates2027 = []; // none publicly declared as of Nov 4, 2026
 const officials = [
  {name:"Jared Gray",role:"Mayor",term:"Jan 2026 to Dec 2029",run:"2025 mayoral race; won 4,506 to 4,197",runSrc:"https://eaglemountain.gov/municipal-general-election-results-canvassed-tuesday-night/",
   note:"Gray did not answer the Daily Herald's 2025 questionnaire. His priorities below come from his 2026 State of the City, where he says 'Less Talk and More Action' was a campaign theme, and from his site. They are post-election statements of his platform, not campaign documents.",
   promises:[
    {p:"Add six million gallons per day to the sewer treatment plant",src:"https://eaglemountain.gov/2026-state-of-the-city/",status:"In progress",pct:50,why:"Up to $220M in water and sewer revenue bonds authorized Feb 17. Construction bid for the 6.0 MGD expansion awarded Aug 18. Wastewater master plan updated Oct 6. The plant is not built yet.",ev:[["Feb 17 bonds",CC(1694)],["Aug 18 bid award",CC(2951)],["Oct 6 master plan",CC(3010)]]},
    {p:"Dig new wells",src:"https://eaglemountain.gov/2026-state-of-the-city/",status:"In progress",pct:35,why:"Land purchase for Well #9 approved Mar 3; culinary water impact fee plan updated Oct 6. No new well reported as producing yet.",ev:[["Mar 3 Well #9",CC(1708)],["Oct 6 water IFFP",CC(3010)]]},
-   {p:"Assess new power solutions",src:"https://eaglemountain.gov/2026-state-of-the-city/",status:"In progress",pct:40,why:"'Assess' is an early-stage commitment. The Alternative Energy Overlay Zone, which sets where power generation may go, passed 4-1 on Jul 7. On Oct 20 the council removed power plant language from the Corrigan Farms agreement (news report; minutes pending).",ev:[["Jul 7 energy overlay","https://eaglemountain.openutah.org/meetings/2026-07-07-eagle-mountain-city-council-to-review-new-senior-housing-and-energy-rules-6ab43f61-5c61-46d6-bf19-04e730721874"],["Oct 20 agenda",CC(3004)]]},
+   {p:"Assess new power solutions",src:"https://eaglemountain.gov/2026-state-of-the-city/",status:"In progress",pct:40,why:"'Assess' is an early-stage commitment. The Alternative Energy Overlay Zone, which sets where power generation may go, passed 4-1 on Jul 7. On Oct 20 the council removed power plant language from the Corrigan Farms agreement (news report; minutes pending). On Oct 27 the Planning Commission recommended 3-0 allowing power transmission lines in the Agricultural Zone; the council has not voted (Utah Record, unofficial).",ev:[["Jul 7 energy overlay","https://eaglemountain.openutah.org/meetings/2026-07-07-eagle-mountain-city-council-to-review-new-senior-housing-and-energy-rules-6ab43f61-5c61-46d6-bf19-04e730721874"],["Oct 20 agenda",CC(3004)]]},
    {p:"Real, measurable progress on traffic congestion through regional and state advocacy",src:"https://eaglemountain.gov/2026-state-of-the-city/",vague:true,status:"In progress",pct:25,why:"Vague, because no target was set. At the 2026 legislative session the planned Lake Mountain Corridor was moved into the state road system, so the state will fund and build it (lobbyist's estimate: construction possibly in 5 to 6 years). Widening Pony Express Pkwy was discussed with Saratoga Springs on Jul 30, with no vote. A citywide speed study was approved Jul 7.",ev:[["Jul 7 legislative update","https://eaglemountain.openutah.org/meetings/2026-07-07-eagle-mountain-city-council-to-review-new-senior-housing-and-energy-rules-6ab43f61-5c61-46d6-bf19-04e730721874"],["Jul 30 joint session",CC(2928)]]},
    {p:"Managed growth: smarter development decisions and stronger coordination with developers",src:"https://eaglemountain.gov/2026-state-of-the-city/",vague:true,status:"Not measurable",pct:null,why:"Too general to score. Related actions: a request to extend the Eagle Quest East development agreement was denied 5-0 (Jul 7), and an updated annexation policy plan was adopted (Jul 7).",ev:[["Jul 7 minutes",CC(2868)]]}
   ]},
@@ -2441,20 +2488,23 @@ const officials = [
   promises:[]}
 ];
 
-// ---- Public opinion (compiled Oct 29, 2026). Not a scientific sample. n = items collected for that topic.
+// ---- Public opinion (compiled Oct 29, 2026; updated Nov 4, 2026). Not a scientific sample. n = items collected for that topic.
 const USU="https://www.usu.edu/utah-wellbeing-project/reports/2026/eaglemountain-wellbeing-survey-findings-2026";
 const opinionTopics=[
  {t:"Growth & traffic",s:"Negative",n:5,sum:"Traffic and the pace of growth are the most consistent complaints in every source type. Even the mayor calls traffic 'one of our biggest frustrations.'",q:[
   ["\"88% of respondents felt population growth was too fast; traffic was the top concern (96%).\" USU Utah Wellbeing Survey, 2026",USU],
   ["Reddit post (Sep 2026), \"Stop Eagle Mountain's Overdevelopment for Big Tech and Developers\": cites traffic, $750M in Meta incentives, and the tax hike","https://www.reddit.com/r/EagleMountain/comments/1w9cn47/stop_eagle_mountains_overdevelopment_for_big_tech/"],
   ["2026 State of the City calls traffic \"one of our biggest frustrations\"","https://eaglemountain.gov/2026-state-of-the-city/"]]},
- {t:"Data centers, QTS & power plants",s:"Mixed",n:8,sum:"Organized opposition shows up at hearings on gas plants and new data-center zoning, focused on emissions, noise and calls for a statewide moratorium. Other hearings drew few speakers, and some residents online favor data centers if roads get built.",q:[
+ {t:"Data centers, QTS & power plants",s:"Mixed",n:10,sum:"Organized opposition shows up at hearings on gas plants and new data-center zoning, focused on emissions, noise and calls for a statewide moratorium. Other hearings drew few speakers, and some residents online favor data centers if roads get built.",q:[
   ["\"Public commenters opposed the natural gas plant (emissions, noise, location).\" Utah Ledger, Mar 3 council meeting","https://utahledger.com/regions/utah-county/eagle-mountain/meetings/council-2026-03-03"],
   ["\"Eagle Mountain rezoning for possible data center draws little opposition\" KSL","https://www.ksl.com/article/51627416/eagle-mountain-rezoning-for-possible-data-center-draws-little-opposition"],
-  ["Reddit replies split: one says the city \"needs to build more houses not data centers\", another says to \"just build the roads and infrastructure\"","https://www.reddit.com/r/EagleMountain/comments/1w9cn47/stop_eagle_mountains_overdevelopment_for_big_tech/"]]},
- {t:"Taxes",s:"Negative",n:4,sum:"The proposed property tax increase for sheriff's deputies (183% as first adopted) drew a resident referendum application. The council repealed it and adopted a smaller 69.8% increase (about $99 a year for a median home). Referendum sponsors said their main concern was transparency, and they acknowledged some increase was needed.",q:[
+  ["Reddit replies split: one says the city \"needs to build more houses not data centers\", another says to \"just build the roads and infrastructure\"","https://www.reddit.com/r/EagleMountain/comments/1w9cn47/stop_eagle_mountains_overdevelopment_for_big_tech/"],
+  ["Statewide, not Eagle Mountain only: 75.8% of Utahns surveyed in Aug 2026 oppose or strongly oppose new or additional data centers in Utah (57.2% strongly). USU Community and Natural Resources Institute","https://www.sltrib.com/news/environment/2026/10/08/utah-data-centers-most-utahns/"],
+  ["An X reply (Nov 1) criticizes Meta's 40-year property tax break; an unverified personal opinion","https://x.com/i/status/2116786271502930404"]]},
+ {t:"Taxes",s:"Negative",n:5,sum:"The proposed property tax increase for sheriff's deputies (183% as first adopted) drew a resident referendum application. The council repealed it and adopted a smaller 69.8% increase (about $99 a year for a median home). Referendum sponsors said their main concern was transparency, and they acknowledged some increase was needed.",q:[
   ["\"Following public pushback and the filing of a resident-led referendum...\" Daily Herald, Aug 20","https://www.heraldextra.com/news/2026/aug/20/eagle-mountain-city-council-repeals-initial-property-tax-raise-agrees-on-lower-rate-hike/"],
-  ["Residents cited cost of living, young families and fixed incomes at the Aug 6 hearing. Utah Ledger","https://utahledger.com/news/eagle-mountain-property-tax-2026"]]},
+  ["Residents cited cost of living, young families and fixed incomes at the Aug 6 hearing. Utah Ledger","https://utahledger.com/news/eagle-mountain-property-tax-2026"],
+  ["An X reply (Oct 31) blames the council for the property tax hike and links it to data center interests; it says '200%+', but the council adopted 69.8% after repealing the first rate. Unverified personal opinion","https://x.com/i/status/2116572063385395443"]]},
  {t:"Water & sewer",s:"Mixed",n:3,sum:"Residents are worried about water supply, including how much water data centers use. The city broke ground on the sewer plant expansion in October.",q:[
   ["Water supply (85%) and water quality (78%) were the No. 2 and No. 3 concerns. USU survey",USU],
   ["\"$120M Utah Wastewater Expansion Targets Rapid Growth, Capacity Crunch\" ENR, Oct 26","https://www.enr.com/articles/64084-120m-utah-wastewater-expansion-targets-rapid-growth-capacity-crunch"]]},
@@ -2470,10 +2520,16 @@ const opinionTopics=[
 ];
 const opinionPolls=[
  {name:"USU Utah Wellbeing Survey, Eagle Mountain 2026",date:"Apr 2026",n:"359 responses (margin of error about 5%; opt-in, married residents overrepresented)",find:"Personal wellbeing 3.92/5, community wellbeing 3.29/5 (both down from 2020). 88% say growth is too fast; 50% say economic development is too slow. Top concerns: traffic 96%, water supply 85%, water quality 78%.",url:USU},
- {name:"Eagle Mountain City community survey 2026",date:"Opened Oct 7, 2026",n:"Results not yet published",find:"The city's annual resident survey is open now. No 2026 results have been released.",url:"https://eaglemountain.gov/share-your-feedback-in-our-community-survey/"}
+ {name:"Eagle Mountain City community survey 2026",date:"Opened Oct 7, 2026",n:"Results not yet published",find:"The city's annual resident survey is open now. As of Nov 4, no 2026 results have been released.",url:"https://eaglemountain.gov/share-your-feedback-in-our-community-survey/"}
 ];
+opinionPolls.push({name:"USU Utah data center survey (statewide)",date:"Aug 2026, published Oct 2026",n:"Nearly 900 Utah residents, weighted to Utah population targets; statewide, not Eagle Mountain-specific",find:"75.8% oppose or strongly oppose building new or additional data centers in Utah, including 57.2% who strongly oppose. Opposition grows for projects closer to home.",url:"https://www.sltrib.com/news/environment/2026/10/08/utah-data-centers-most-utahns/"});
 const opinionNoPoll="No Y2 Analytics or Deseret News/Hinckley poll specific to Eagle Mountain was found for 2026.";
 const headlines=[
+ ["2026-11-03", "What's on the agenda: Nov 4 council meeting (employer incentives, water rights, turf rules)", "Eagle Mountain City", "https://eaglemountain.gov/whats-on-the-agenda-eagle-mountain-city-council-meeting-november-4/"],
+ ["2026-11-02", "Utah's largest school district is splitting into three; a long-term Meta tax deal won't benefit them equally", "Salt Lake Tribune", "https://www.sltrib.com/news/education/2026/11/02/utahs-largest-school-district-is/"],
+ ["2026-11-02", "City launches 'Emmie,' an AI city helper available by web chat and text", "Eagle Mountain City", "https://eaglemountain.gov/eagle-gone-digital-meet-emmie-24-7-city-helper/"],
+ ["2026-11-02", "What Amendments A and B would change, the council's turf vote, and a golf course land deal", "Eagle Mountain Value", "https://www.eaglemountainvalue.com/p/valueletter-2026-november-02"],
+ ["2026-10-27", "Eagle Mountain earns Healthy Utah Community designation", "Eagle Mountain City", "https://eaglemountain.gov/get-healthy-utah-community/"],
  ["2026-10-28","Eagle Mountain takes first steps toward an aviation hub","Eagle Mountain City","https://eaglemountain.gov/aam-aviation-hub-zero-gravity-summit/"],
  ["2026-10-26","$120M wastewater expansion targets rapid growth, capacity crunch","ENR","https://www.enr.com/articles/64084-120m-utah-wastewater-expansion-targets-rapid-growth-capacity-crunch"],
  ["2026-10-26","The city wants to allow power lines on farm-zoned land","Eagle Mountain Value","https://emv.soudub.com/issues/valueletter-2026-october-26/"],
@@ -2483,10 +2539,5 @@ const headlines=[
  ["2026-10-07","City opens 2026 community survey","Eagle Mountain City","https://eaglemountain.gov/share-your-feedback-in-our-community-survey/"],
  ["2026-09-25","Postal worker accused of tossing Utah ballots says he had no political motive","Salt Lake Tribune","https://www.sltrib.com/news/politics/2026/09/25/postal-worker-accused-tossing-utah/"],
  ["2026-09","Eagle Mountain rezoning for possible data center draws little opposition","KSL","https://www.ksl.com/article/51627416/eagle-mountain-rezoning-for-possible-data-center-draws-little-opposition"],
- ["2026-09","Utah postal worker accused of throwing away 300 mail-in ballots in church parking lot","KSL","https://www.ksl.com/article/51627290/utah-postal-worker-accused-of-throwing-away-300-mail-in-ballots-in-church-parking-lot"],
- ["2026-09-14","Meta boosts Eagle Mountain investment, $3B+ Utah data center","Utah Business","https://www.utahbusiness.com/industry/2026/09/14/meta-boosts-eagle-mountain-investment-3-billion-utah-data-center/"],
- ["2026-08-20","Council repeals initial property tax raise, agrees on lower rate hike","Daily Herald","https://www.heraldextra.com/news/2026/aug/20/eagle-mountain-city-council-repeals-initial-property-tax-raise-agrees-on-lower-rate-hike/"],
- ["2026-08-20","A canceled tax increase, a confirmed Smith's, and free job help","Eagle Mountain Value","https://www.eaglemountainvalue.com/p/valueletter-2026-august-20"],
- ["2026-08","Council set, repealed and reset its 2026 property tax rate in August","Utah Ledger","https://utahledger.com/news/eagle-mountain-property-tax-2026"],
- ["2026-03-12","2026 State of the City: 'Less Talk & More Action'","Eagle Mountain City","https://eaglemountain.gov/2026-state-of-the-city/"]
+ ["2026-09","Utah postal worker accused of throwing away 300 mail-in ballots in church parking lot","KSL","https://www.ksl.com/article/51627290/utah-postal-worker-accused-of-throwing-away-300-mail-in-ballots-in-church-parking-lot"]
 ];
