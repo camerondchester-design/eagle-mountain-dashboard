@@ -18,7 +18,7 @@ Push this folder to a repo, then Settings → Pages → deploy from branch (root
 Edit `data.js`. Rules: every item needs a source URL; use `expected: true` for dates that are forecasts; write "Unknown"/"TBD" rather than guessing; label third-party or unconfirmed claims. Update `TODAY` and the footer date.
 
 ## Caveats
-Compiled Oct 29, 2026, last refreshed Nov 4, 2026 from public sources, including independent civic sites (openutah.org, utahledger.com, civicrollcall.com, emv.soudub.com). Map pins were geocoded via OpenStreetMap Nominatim; approximate pins are marked. Not affiliated with Eagle Mountain City.
+Compiled Oct 29, 2026, last refreshed Nov 11, 2026 from public sources, including independent civic sites (openutah.org, utahledger.com, civicrollcall.com, emv.soudub.com). Map pins were geocoded via OpenStreetMap Nominatim; approximate pins are marked. Not affiliated with Eagle Mountain City.
 
 ## Meetings data
 `meetings` in `data.js` comes from the city's CivicClerk API, e.g. `https://eaglemountainut.api.civicclerk.com/v1/Events?$filter=startDateTime ge 2026-01-01T00:00:00Z&$orderby=startDateTime desc`. Summaries are hand-written from agendas/approved minutes.
